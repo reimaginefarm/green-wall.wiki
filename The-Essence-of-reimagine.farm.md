@@ -1,0 +1,6 @@
+The Green Wall is a modular approach to soilless vertical farming. It takes advantage of fogponics (usage of fog in farming) and the Internet of Things to increase efficiency & crop yield while limiting waste output to solve traditional resource-intensive farming.
+
+Other vertical farming solutions are designed as inflexible megastructures, whether they come in the form of fixed racks of plants or remodeled shipping containers. On the contrary, the Green Wall allows vertical farming to occur at home or industrial campus, emphasizing the ability to resize and reshape, as well as allowing for the option to share data across communities local or international. Moreover, the Green Wall was developed to be equipped with replaceable and widely known components, eliminating any reliance on proprietary hardware or software. This allows for the system to be rebuilt with a completely different set of suppliers without any compromise in functionalities, championing adaptability. In short, the Green Wall is clean farming made modular and decentralized.
+
+The first prototype was debuted, completely operational, at the solar-powered house built by Team NYUAD for the Solar Decathlon Middle East. We are now improving it. 
+
